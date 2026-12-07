@@ -1,0 +1,3 @@
+farmer_product_name,pack_size,unit,decision,catalogue_row,item_code,note
+# Add one line per manual decision. decision = MATCH (give catalogue_row or item_code) | NEW | IGNORE,,,,,,
+# Example: Rose Apple,0.25,kg,MATCH,,<item_code>,approved by category manager,,,,,

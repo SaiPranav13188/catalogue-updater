@@ -1,0 +1,11 @@
+[
+  {
+    "run_at": "2026-12-07T11:26:57",
+    "farmer_file": "Farmer Extract XL.xls",
+    "farmer_sha256": "00a7616fd30db8c7240fb41aa20d990511949f6ce1730878cb5e53ae349e1b87",
+    "product_file": "Product Details XL.xls",
+    "product_sha256": "d64c1f3e4852119968ab7f14498a76d355ac279852916fce42055469f24a9880",
+    "output_file": "Product Details XL - Updated.xlsx",
+    "output_sha256": "ccf8cc4ec4659fc94e7f746be6a25e619c11d7d741c3438bc03889a948f95248"
+  }
+]

@@ -1,0 +1,17 @@
+11:26:57 INFO    Products: Product Details XL.xls
+11:26:57 INFO    Farmer  : Farmer Extract XL.xls
+11:26:57 INFO    Product file: sheet 'Products', header row 1, 814 rows
+11:26:57 INFO    Farmer extract: sheet 'Product Orders', header row 1, 9 rows
+11:26:57 INFO      UNMATCHED Cauliflower, 1 pc      no catalogue product shares a meaningful word
+11:26:57 INFO      MATCHED   Palak                  -> row 89: Palak / Spinach - Natural | 1 bundle
+11:26:57 INFO      MATCHED   Yellow Capsicum        -> row 517: Yellow Capsicum - Natural | ढाई सौ ग्राम (250 gm)
+11:26:57 INFO      UNMATCHED Lettuce Green          not in catalogue (best name similarity 0.43 < 0.6)
+11:26:57 INFO      UNMATCHED Mint Leaves            not in catalogue (best name similarity 0.44 < 0.6)
+11:26:57 INFO      MATCHED   Raw Banana             -> row 527: Raw Banana (For Curry) - Natural | एक (1 count)
+11:26:57 INFO      MATCHED   Papaya                 -> row 522: Papaya | 950 - 1050 gm (1 count)
+11:26:57 INFO      UNMATCHED Beetroot Ooty          not in catalogue (closest product 'Kanji Traditional Drink (Beetroot) - Natural (25 rs ref
+11:26:57 INFO      REVIEW    Rose Apple             product 'Rose Apple/Panneer - Natural' found but no variant has pack size 250 gm (catalogu
+11:26:57 INFO    Updated 4 | Review 1 | Unmatched 4 | Invalid 0 | cells changed 7
+11:26:57 INFO    Integrity check: PASSED
+11:26:57 INFO    Updated catalogue: output/Product Details XL - Updated.xlsx
+11:26:57 INFO    Report           : output/Update Report.xlsx
